@@ -1,0 +1,23 @@
+{
+  "name": "mi-proyecto",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "start": "node app.js",
+  "star": "node Ejercicios/ejercicio-01.js",
+  "ej1": "node Ejercicios/ejercicio-01.js",
+  "ej2": "node Ejercicios/ejercicio-02.js",
+  "ej3": "node Ejercicios/ejercicio-03.js",
+  "ej4": "node Ejercicios/ejercicio-04.js",
+  "ej5": "node Ejercicios/ejercicio-05.js",
+  "ej6": "node Ejercicios/ejercicio-06.js",
+  "ej7": "node Ejercicios/ejercicio-07.js",
+  "ej8": "node Ejercicios/ejercicio-08.js",
+  "ej9": "node Ejercicios/ejercicio-09.js",
+  "ej10": "node Ejercicios/ejercicio-10.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
